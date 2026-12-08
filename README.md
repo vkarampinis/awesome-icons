@@ -59,7 +59,7 @@ Please read the [contribution guidelines](contributing.md) before contributing
 - [teenyicons](https://teenyicons.com/) - Tiny minimal 1px icons designed to fit in the smallest places.
 - [DevUI Icons, by Huawei Cloud](https://github.com/DevCloudFE/devui-icons) - DevUI font icons.
 - [Ant Design Icons, by Ant Financial](https://ant.design/components/icon/) - ⭐ Ant Design SVG Icons.
-- [Boxicons](https://boxicons.com/) - Boxicons is a simple vector icons set carefully crafted for designers and developers to use in your next project.
+- [Boxicons](https://boxicons.com/) - 3,800+ free icons including brand logos, as SVG, icon font, and React, Vue and Svelte packages.
 - [Eva Icons](https://akveo.github.io/eva-icons/) - Eva Icons is a pack of more than 480 beautifully crafted Open Source icons for common actions and items.
 - [Remix Icon](https://remixicon.com/) - Remix Icon is a set of open-source neutral-style system symbols elaborately crafted for designers and developers.
 - [Themify Icons](https://themify.me/themify-icons) - Themify Icons is a complete set of icons for use in web design and apps, consisting of 320+ pixel-perfect, hand-crafted icons that draw inspiration from Apple iOS 7.
