@@ -34,7 +34,6 @@ Please read the [contribution guidelines](contributing.md) before contributing
 - [SVGicons](https://svgicons.com/) - Search and browse open-source SVG icon sets for web and application development.
 - [BlendIcons](https://blendicons.com/) - 350K+ free static and animated icons in 8 matching styles, SVG and PNG, no login, with a free Figma plugin.
 
-
 ## Generic
 - [Simple icons](https://simpleicons.org/) - Over 1000 Free SVG icons for popular brands.
 - [thesvg](https://thesvg.org/) - 5,600+ free SVG icons for brands, AWS, Azure, and GCP. React, Vue, Svelte components, CLI, and CDN.
